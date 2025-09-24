@@ -2,6 +2,10 @@
 
 A real-time monitoring tool using AI to analyze video feeds for security, compliance, and facial attributes.
 
+
+<img width="1440" height="900" alt="Screenshot 2025-09-24 at 7 35 21 PM" src="https://github.com/user-attachments/assets/c38b10a2-ace2-44f4-8683-88bdfe957bb4" />
+
+
 ## Features
 * Real-time Person Detection & Counting: Utilizes OpenCV's Haar Cascade classifier to detect and count the number of people in the frame.
 
